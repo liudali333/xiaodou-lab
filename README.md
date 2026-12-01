@@ -162,3 +162,12 @@ AI 实践者｜电商从业者｜[Daly未下线](https://github.com/liudali333)
 <sub>独立社区项目，与小豆、豆包及其他厂商无官方隶属关系。项目自有内容采用 MIT 许可；第三方商标及素材归其权利人所有。本项目不提供邀请码交易，不承诺商业收益。</sub>
 
 </div>
+
+## 联系 / 加入 AI 群
+
+欢迎交流 AI 工具、Agent、ComfyUI 与自动化实践，分享学习资源。
+
+| 联系作者 | 加入 AI 交流学习群 |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/liudali333/liudali333/main/images/wechat-qr.png" width="160" alt="Daly个人微信二维码"> | <img src="https://raw.githubusercontent.com/liudali333/liudali333/main/images/group-wechat-qr.png" width="160" alt="AI交流学习微信群二维码"> |
+| 添加微信请备注「github」 | 扫码进群；若群二维码失效，可添加作者微信咨询 |
